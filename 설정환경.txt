@@ -1,0 +1,7 @@
+https://inpa.tistory.com/entry/CMDER-💽-cmder-설치-설정-문자깨짐-해결법
+바닐라스크립트( 스코프, 클로저 )
+
+파워쉘 대신 cmder 사용
+
+(폭포수 모델 <-> 애자일 ) 
+	배포 => EC2 => 유닉스계열 -> cmder
